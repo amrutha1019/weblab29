@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+           xsi:noNamespaceSchemaLocation="books.xsd">
+
+    <book>
+        <title>Artificial Intelligence Basics</title>
+        <author>Stuart Russell</author>
+        <isbn>9780134610993</isbn>
+        <publisher>Pearson</publisher>
+        <edition>3</edition>
+        <price>950</price>
+    </book>
+
+    <book>
+        <title>Data Mining Techniques</title>
+        <author>Jiawei Han</author>
+        <isbn>9780123814791</isbn>
+        <publisher>Elsevier</publisher>
+        <edition>2</edition>
+        <price>820</price>
+    </book>
+
+    <book>
+        <title>Computer Networks Fundamentals</title>
+        <author>Andrew S. Tanenbaum</author>
+        <isbn>9780132126953</isbn>
+        <publisher>Pearson</publisher>
+        <edition>5</edition>
+        <price>780</price>
+    </book>
+
+</bookstore>
